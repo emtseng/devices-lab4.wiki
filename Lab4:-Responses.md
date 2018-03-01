@@ -1,6 +1,6 @@
 # Part A. Revisiting Blink
 
-1. Blinking
+## 1. Blinking
 
 **a. What line(s) of code do you need to change to make the LED blink (like, at all)?**
 
@@ -27,7 +27,9 @@ void loop() {
 
 **c. What circuit element would you want to add to protect the board and LED?**
 
-2. Digitally toggling LEDs
+A resistor!
+
+## 2. Digitally toggling LEDs
 
 **a. Which lines do you need to modify to correspond with your button and LED pins?**
 
@@ -53,3 +55,30 @@ void loop() {
   }
 }
 ```
+## 3. Fading
+
+**a) Which line(s) of code do you need to modify to correspond with your LED pin?**
+
+My LED is actually already on pin 9, so I did not need to modify the code.
+
+**b) How would you change the rate of fading?**
+Change the milliseconds the LED delays in loop().
+
+```
+void loop() {
+  // set the brightness of pin 9:
+  analogWrite(led, brightness);
+
+  // change the brightness for next time through the loop:
+  brightness = brightness + fadeAmount;
+
+  // reverse the direction of the fading at the ends of the fade:
+  if (brightness <= 0 || brightness >= 255) {
+    fadeAmount = -fadeAmount;
+  }
+  // wait for __ milliseconds to see the dimming effect
+  delay(15);
+}
+```
+
+**c) (Extra) Since the human eye doesn't see increases in brightness linearly and the diode brightness is also nonlinear with voltage, how could you change the code to make the light appear to fade linearly?**
