@@ -78,5 +78,6 @@ void loop() {
   delay(15);
 }
 ```
+[Video: Button](https://vimeo.com/259612390)
 
-**c) (Extra) Since the human eye doesn't see increases in brightness linearly and the diode brightness is also nonlinear with voltage, how could you change the code to make the light appear to fade linearly?**
+[Video: Fade](https://vimeo.com/259612397)
