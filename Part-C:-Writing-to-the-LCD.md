@@ -51,3 +51,45 @@ void loop() {
 
 **e. Include a copy of your FSR thumb wrestling code in your lab write-up.**
 
+```
+// include the library code:
+#include <LiquidCrystal.h>
+
+// initialize the library by associating any needed LCD interface pin
+// with the arduino pin number it is connected to
+const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
+LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
+
+int wrestler1 = A0;   // Wrestler 1 lives on A0
+int wrestler2 = A1;   // Wrestler 2 lives on A1
+
+void setup() {
+  // set up the LCD's number of columns and rows:
+  lcd.begin(16, 2);
+  lcd.print("!!!WWE Thumb Edition!!!");
+  pinMode(wrestler1, INPUT);
+  pinMode(wrestler2, INPUT);
+}
+
+void loop() {
+  lcd.print(" ");
+  lcd.setCursor(0,0);
+  // read the value from the wrestlers:
+  int w1 = analogRead(wrestler1);
+  int w2 = analogRead(wrestler2);
+  if (w2 > w1) {
+    lcd.setCursor(0,0);
+    lcd.print("W2 is winning by:");
+    lcd.setCursor(0,1);
+    lcd.print((w2 - w1) / 4);
+  } else if (w1 > w2) {
+    lcd.setCursor(0,0);
+    lcd.print("W1 is winning by:");
+    lcd.setCursor(0,1);
+    lcd.print((w1 - w2) / 4);
+  } else {
+    lcd.setCursor(0,0);
+    lcd.print("Wrestlers, begin!");
+  }
+}
+```
