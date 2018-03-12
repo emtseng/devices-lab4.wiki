@@ -1,10 +1,10 @@
 ## 1. Potentiometer
 ### [Video](https://vimeo.com/259612384)
 ### Photos
-<img src="https://dl.dropboxusercontent.com/s/q2neqokhhcyvfmh/AnalogInput_1.png?dl=0" width=175px alt="Image of potentiometer controlling LED intensity, part 1/4">
-<img src="https://dl.dropboxusercontent.com/s/fjrfkdnbttd48ao/AnalogInput_2.png?dl=0" width=175px alt="Image of potentiometer controlling LED intensity, part 2/4">
-<img src="https://dl.dropboxusercontent.com/s/lclhqfbwu8e1edg/AnalogInput_3.png?dl=0" width=175px alt="Image of potentiometer controlling LED intensity, part 3/4">
-<img src="https://dl.dropboxusercontent.com/s/fi7crh5yqizsymm/AnalogInput_4.png?dl=0" width=175px alt="Image of potentiometer controlling LED intensity, part 4/4">
+<img src="https://dl.dropboxusercontent.com/s/q2neqokhhcyvfmh/AnalogInput_1.png?dl=0" width=174px alt="Image of potentiometer controlling LED intensity, part 1/4">
+<img src="https://dl.dropboxusercontent.com/s/fjrfkdnbttd48ao/AnalogInput_2.png?dl=0" width=174px alt="Image of potentiometer controlling LED intensity, part 2/4">
+<img src="https://dl.dropboxusercontent.com/s/lclhqfbwu8e1edg/AnalogInput_3.png?dl=0" width=174px alt="Image of potentiometer controlling LED intensity, part 3/4">
+<img src="https://dl.dropboxusercontent.com/s/fi7crh5yqizsymm/AnalogInput_4.png?dl=0" width=174px alt="Image of potentiometer controlling LED intensity, part 4/4">
 
 ### Code
 ```
