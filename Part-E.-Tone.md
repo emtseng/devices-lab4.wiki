@@ -1,6 +1,6 @@
 ### Questions
 
-a. How would you change the code to make the song play twice as fast?
+**a. How would you change the code to make the song play twice as fast?**
 
 Change the note duration calculation to divide 500 milliseconds (1s / 2) by the note type.
 
@@ -21,3 +21,7 @@ void setup() {
     noTone(8);
   }
 }
+
+**b. What song is playing?**
+
+The Star Wars theme!
