@@ -1,4 +1,4 @@
-Our timer uses a potentiometer scaled to 0-60 seconds as input. The user can increase or decrease the time left at any point in the countdown.
+Our timer uses a potentiometer scaled to 0-60 seconds as input. The user can increase or decrease the time left at any point in the countdown. When the time is up, it displays the message "Time's up!".
 
 ### [Video](https://vimeo.com/259724698)
 
