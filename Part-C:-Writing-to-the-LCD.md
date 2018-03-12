@@ -22,6 +22,31 @@ void setup() {
 
 **d. Include a copy of your Lowly Multimeter code in your lab write-up.**
 
+```
+#include <LiquidCrystal.h>
+
+const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
+LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
+
+int sensorPin = A0;    // select the input pin for the potentiometer
+int sensorValue = 0;  // variable to store the value coming from the sensor
+
+void setup() {
+  // set up the LCD's number of columns and rows:
+  lcd.begin(16, 2);
+  lcd.print("Sensor val: ");
+  pinMode(sensorPin, INPUT);
+}
+
+void loop() {
+  lcd.setCursor(0,1);
+  // read the value from the sensor:
+  sensorValue = analogRead(sensorPin);
+  // transmit that value to the LCD, scaled for analogWrite (1023 -> 255)
+  lcd.print(sensorValue / 4);
+  lcd.print(" ");
+}
+```
 
 
 **e. Include a copy of your FSR thumb wrestling code in your lab write-up.**
