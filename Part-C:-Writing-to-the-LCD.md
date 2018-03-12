@@ -79,8 +79,6 @@ void setup() {
 }
 
 void loop() {
-  lcd.print(" ");
-  lcd.setCursor(0,0);
   // read the value from the wrestlers:
   int w1 = analogRead(wrestler1);
   int w2 = analogRead(wrestler2);
@@ -95,8 +93,10 @@ void loop() {
     lcd.setCursor(0,1);
     lcd.print((w1 - w2) / 4);
   } else {
+    lcd.setCursor(0,1);
+    lcd.print("                ");
     lcd.setCursor(0,0);
-    lcd.print("Wrestlers, begin!");
+    lcd.print("Wrestlers, go!  ");
   }
 }
 ```
