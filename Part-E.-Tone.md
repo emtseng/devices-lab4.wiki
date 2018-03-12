@@ -11,7 +11,7 @@ void setup() {
 
     // to calculate the note duration, take one second divided by the note type.
     //e.g. quarter note = 500 / 4, eighth note = 1000/8, etc.
-    int noteDuration = 500 / noteDurations[thisNote];
+    int noteDuration = 500 / noteDurations[thisNote]; #calculated with 500 seconds to play 2x as fast
     tone(8, melody[thisNote], noteDuration);
 
     // to distinguish the notes, set a minimum time between them.
