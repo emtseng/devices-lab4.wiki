@@ -29,6 +29,10 @@ A resistor!
 
 ## 2. Digitally toggling LEDs
 
+### [Video: Button](https://vimeo.com/259612390)
+
+### Questions
+
 **a. Which lines do you need to modify to correspond with your button and LED pins?**
 
 The consts corresponding to buttonPin and ledPin.
@@ -55,6 +59,10 @@ void loop() {
 ```
 ## 3. Fading
 
+### [Video: Fade](https://vimeo.com/259612397)
+
+### Questions
+
 **a) Which line(s) of code do you need to modify to correspond with your LED pin?**
 
 My LED is actually already on pin 9, so I did not need to modify the code.
@@ -78,6 +86,3 @@ void loop() {
   delay(15);
 }
 ```
-[Video: Button](https://vimeo.com/259612390)
-
-[Video: Fade](https://vimeo.com/259612397)
