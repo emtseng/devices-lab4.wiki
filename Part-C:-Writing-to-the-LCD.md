@@ -1,8 +1,10 @@
 ## Lowly Multimeter
 
-[VIDEO](https://vimeo.com/259711377)
+### [Video](https://vimeo.com/259711377)
+### Photo
 ![](https://dl.dropboxusercontent.com/s/kr88y4x5ah18zku/Multimeter-clip.png?dl=0)
 
+### Code
 ```
 #include <LiquidCrystal.h>
 
@@ -31,9 +33,11 @@ void loop() {
 
 ## Thumb Wrestling
 
-[VIDEO](https://vimeo.com/259711366)
+### [Video](https://vimeo.com/259711366)
+### Photo
 ![](https://dl.dropboxusercontent.com/s/rgsi9swc58c4f52/Wrestling-clip.png?dl=0)
 
+### Code
 ```
 // include the library code:
 #include <LiquidCrystal.h>
