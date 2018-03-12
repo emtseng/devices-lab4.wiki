@@ -27,6 +27,12 @@ void loop() {
 
 ## 2. Force Sensitive Sensor
 
+### Video
+
+### Photos
+
+### Questions
+
 **a. What resistance values do you see from your force sensor?**
 
 **b. What kind of relationship does the resistance have as a function of the force applied? (e.g., linear?)**
