@@ -4,6 +4,7 @@
 
 Change the note duration calculation to divide 500 milliseconds (1s / 2) by the note type.
 
+```
 void setup() {
   // iterate over the notes of the melody:
   for (int thisNote = 0; thisNote < 8; thisNote++) {
@@ -21,6 +22,7 @@ void setup() {
     noTone(8);
   }
 }
+```
 
 **b. What song is playing?**
 
