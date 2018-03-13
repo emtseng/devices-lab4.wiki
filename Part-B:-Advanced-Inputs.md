@@ -27,9 +27,8 @@ void loop() {
 
 ## 2. Force Sensitive Sensor
 
-### Video
+### [Video](https://drive.google.com/file/d/19nZW2bdBCBNxnbzg1YS0S9K18mx7wE_R/view?usp=sharing)
 
-### Photos
 
 ### Questions
 
