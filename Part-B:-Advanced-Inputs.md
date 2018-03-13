@@ -35,6 +35,12 @@ void loop() {
 
 **a. What resistance values do you see from your force sensor?**
 
+The resistance values range from 0 to 1023. When there is no force applied, the circuit is open. As force increases, resistance decreases.
+
 **b. What kind of relationship does the resistance have as a function of the force applied? (e.g., linear?)**
 
+The relationship appears to be linear, but it is actually logarithmic.
+
 **c. Can you change the LED fading code values so that you get the full range of output voltages from the LED when using your FSR?**
+
+Yes, but the FSR range has to be mapped to the LED values, so the sensorValue has to be divided by 4.
